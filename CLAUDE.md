@@ -49,7 +49,13 @@ Chris es el dueño del proyecto. Perfil: **técnico básico, no developer**.
 **Lo que Whistle NO es** (decirlo internamente para no desviar el mensaje):
 no es vigilancia/delación · no es app de denuncias formales · no compite con la policía (somos la capa anterior) · no pide "perseguir" a nadie (solo pulsar un botón).
 
-> ⚠️ **Fase actual (2026-05): PRE-LANZAMIENTO, sin tracción real.** Aún no hay usuarios ni alertas suficientes. Los reels que muestran datos ("47 alertas activas") **requieren mockup con disclaimer explícito ("simulación")** hasta que tengamos data real. Esto condiciona los ángulos B y C (ver §3).
+> ⚠️ **Fase actual (2026-05): PRE-LANZAMIENTO + PAUSA ESTRATÉGICA.**
+> - **Sin tracción real:** aún no hay usuarios ni alertas suficientes. Los reels que muestran datos ("47 alertas activas") **requieren mockup con disclaimer explícito ("simulación")** hasta que tengamos data real. Condiciona los ángulos B y C (ver §3).
+> - **Pausa estratégica esperando socio institucional** (administración catalana; ver §8). **Implicación clave para los reels:** producir reels ahora es **exploración de mensaje y branding, NO una campaña de adquisición masiva.** Las decisiones deben respetar esa fase:
+>   - **No quemar audios trending caros** ni "gastar" oportunidades de alcance en material exploratorio.
+>   - **Cero inversión publicitaria** (nada de ads de pago / boosting).
+>   - **Foco en aprender qué resuena** (hook, ángulo, tono por audiencia), no en maximizar instalaciones.
+>   - Las **métricas norte de §7 son referencia de medio plazo, no objetivos a forzar ahora.** En esta fase prima el aprendizaje cualitativo (retención a 3s, comentarios, qué ángulo engancha) sobre el volumen.
 
 ---
 
@@ -179,7 +185,8 @@ Cada reel debe encajar en uno de estos (o proponer uno nuevo y argumentarlo).
 
 ## 8. Pendientes / cosas a confirmar (mantener al día)
 
-- ⏳ **Dominio `whistle.app` y handle `@whistle.app`: provisionales, sin confirmar.** No los des por canónicos hasta que Chris lo verifique.
+- ⏳ **Dominio `whistle.app` y handle `@whistle.app`: provisionales, sin confirmar.** No los des por canónicos hasta que Chris lo verifique. **No los uses en QRs reales aún** (un QR a una URL no confirmada es un QR quemado).
 - ⏳ Whistle está **pre-lanzamiento**: sin data real → ángulos B y C necesitan mockup con disclaimer.
+- ⏳ **Organismo del socio institucional por concretar.** Chris lo describe como "Ayuntamiento de Cataluña"; confirmar el organismo exacto (Generalitat / Ajuntament de Barcelona / otro) porque condiciona el mensaje.
 - ⏳ Analytics/UTM en la landing: aún no implementado (necesario para tracking de CTAs).
 - ⏳ Decisión Nivel 2: orquestador Python vs. Claude Code como agente.
